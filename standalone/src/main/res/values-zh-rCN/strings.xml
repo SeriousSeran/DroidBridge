@@ -82,4 +82,19 @@
     <string name="shizuku_open_legacy">打开 Shizuku</string>
     <string name="shizuku_plus_help">Shizuku Plus 设置帮助</string>
     <string name="updates_awaiting_confirmation">等待系统安装确认。若未出现确认界面，请取消本次更新后重试。</string>
+    <string name="pilot_test">测试本地 MCP 连接</string>
+    <string name="pilot_testing">正在检查本地运行时…</string>
+    <string name="pilot_missing">运行时不可用。请打开卓爱桥并检查运行时状态。</string>
+    <string name="pilot_disabled">本地 MCP 已关闭。请前往本地 MCP 设置启用。</string>
+    <string name="pilot_stopped">监听器已停止。请前往本地 MCP 设置检查状态。</string>
+    <string name="pilot_ready">本地监听器正在运行 · %1$s · %2$s</string>
+    <string name="pilot_live">测试距离传感器</string>
+    <string name="pilot_stop">停止传感器预览</string>
+    <string name="pilot_sim">模拟距离变化</string>
+    <string name="pilot_no_sensor">距离读数不可用</string>
+    <string name="pilot_wait">正在等待距离读数…</string>
+    <string name="pilot_real">设备传感器</string>
+    <string name="pilot_mock">模拟</string>
+    <string name="pilot_near">%1$s · 近。传感器检测到附近的物体，预览规则已匹配。</string>
+    <string name="pilot_far">%1$s · 远。预览规则要求附近有物体，因此已跳过。</string>
 </resources>

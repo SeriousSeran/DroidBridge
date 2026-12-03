@@ -82,4 +82,19 @@
     <string name="shizuku_open_legacy">Open Shizuku</string>
     <string name="shizuku_plus_help">Shizuku Plus setup help</string>
     <string name="updates_awaiting_confirmation">Waiting for system installation confirmation. If no confirmation appears, cancel this update and retry.</string>
+    <string name="pilot_test">Test local MCP connection</string>
+    <string name="pilot_testing">Checking local runtime…</string>
+    <string name="pilot_missing">Runtime unavailable. Open DroidBridge and check runtime status.</string>
+    <string name="pilot_disabled">Local MCP is off. Open Local MCP to enable it.</string>
+    <string name="pilot_stopped">Listener stopped. Open Local MCP to check its status.</string>
+    <string name="pilot_ready">Local listener running · %1$s · %2$s</string>
+    <string name="pilot_live">Try proximity sensor</string>
+    <string name="pilot_stop">Stop sensor preview</string>
+    <string name="pilot_sim">Simulate proximity change</string>
+    <string name="pilot_no_sensor">Proximity reading unavailable</string>
+    <string name="pilot_wait">Waiting for a proximity reading…</string>
+    <string name="pilot_real">Pixel sensor</string>
+    <string name="pilot_mock">Simulation</string>
+    <string name="pilot_near">%1$s · Near. The preview rule matched because the sensor detected a nearby object.</string>
+    <string name="pilot_far">%1$s · Far. The preview rule skipped because it requires a nearby object.</string>
 </resources>

@@ -38,6 +38,7 @@ fun AgentConnectionRoute(
     openMcp: () -> Unit,
     openTunnel: () -> Unit,
     debugConnectionNotice: String? = null,
+    pilotTools: (@Composable () -> Unit)? = null,
     back: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -66,6 +67,7 @@ fun AgentConnectionRoute(
                     )
                 }
             }
+            if (pilotTools != null) item { pilotTools() }
             if (state.failed) {
                 item {
                     ListItem(
