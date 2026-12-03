@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="debug_connection_notice">DroidBridge (Debug) uses separate connection settings. Generate a test token for Local MCP or use separate credentials for the ChatGPT tunnel.</string>
     <string name="action_check_for_updates">Check for updates</string>
     <string name="action_confirm_allowed">Allowed</string>
     <string name="action_confirm_locked">Locked</string>

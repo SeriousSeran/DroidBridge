@@ -37,6 +37,7 @@ fun AgentConnectionRoute(
     viewModel: McpViewModel,
     openMcp: () -> Unit,
     openTunnel: () -> Unit,
+    debugConnectionNotice: String? = null,
     back: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -57,6 +58,14 @@ fun AgentConnectionRoute(
         },
     ) { padding ->
         LazyColumn(modifier = Modifier.fillMaxSize().padding(padding)) {
+            if (debugConnectionNotice != null) {
+                item {
+                    ListItem(
+                        headlineContent = { Text(debugConnectionNotice) },
+                        modifier = Modifier.testTag("agent:debug-connection-notice"),
+                    )
+                }
+            }
             if (state.failed) {
                 item {
                     ListItem(

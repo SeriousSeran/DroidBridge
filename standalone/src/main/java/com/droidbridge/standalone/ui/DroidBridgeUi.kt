@@ -482,6 +482,11 @@ private fun NavigationRoot(state: AppUiState, viewModel: AppViewModel, graph: Ap
                     viewModel = viewModel { McpViewModel(graph.client) },
                     openMcp = { backStack.add(MCP) },
                     openTunnel = { backStack.add(TunnelSetup) },
+                    debugConnectionNotice = if (BuildConfig.DEBUG) {
+                        stringResource(AppR.string.debug_connection_notice)
+                    } else {
+                        null
+                    },
                 ) { backStack.removeLastOrNull() }
             }
             entry<MCP> {

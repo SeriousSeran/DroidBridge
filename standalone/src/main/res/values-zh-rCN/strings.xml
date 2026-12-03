@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="debug_connection_notice">卓爱桥（调试版）使用独立的连接设置。请为本地 MCP 生成测试令牌，或为 ChatGPT 隧道使用独立的凭据。</string>
     <string name="action_check_for_updates">检查更新</string>
     <string name="action_confirm_allowed">已允许</string>
     <string name="action_confirm_locked">已锁定</string>
