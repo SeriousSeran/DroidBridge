@@ -88,6 +88,23 @@ class DoorbellAdmissionTest {
         assertNull(restarted.claim(entry.copy(chatId = "alice"), chats, now))
     }
 
+    @Test
+    fun diskJournalPreservesWindowAndRecoversAnInterruptedClaim() {
+        val directory = java.nio.file.Files.createTempDirectory("doorbell-test")
+        try {
+            fun reopen() = DoorbellAdmission(FileDoorbellJournal(directory))
+            assertTrue(reopen().arm(now))
+            assertNotNull(reopen().claim(entry, chats, now))
+            assertTrue(reopen().recover())
+            assertEquals(DoorbellDelivery.Uncertain, FileDoorbellJournal(directory).read().lastClaim?.delivery)
+            assertTrue(reopen().acknowledgeUncertain())
+            assertTrue(reopen().arm(now))
+            assertNull(reopen().claim(entry, chats, now))
+        } finally {
+            directory.toFile().deleteRecursively()
+        }
+    }
+
     private class MemoryJournal : DoorbellJournal {
         var state = DoorbellState()
         var fail = false
